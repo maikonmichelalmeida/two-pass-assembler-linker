@@ -1,0 +1,14 @@
+name: Toolchain CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and validate linked image
+        run: bash tests/run_tests.sh
+
