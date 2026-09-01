@@ -1,6 +1,6 @@
 # Montador, ligador e simulador de máquina didática
 
-Ferramenta acadêmica de Programação de Sistemas, desenvolvida em C++ em 2019. O projeto lê dois módulos Assembly, constrói tabelas de símbolos, resolve referências externas, gera código ligado e o executa em um simulador de acumulador.
+Fiz este trabalho de Programação de Sistemas em C++ em 2019. O programa lê dois módulos Assembly, monta as tabelas de símbolos, resolve referências externas, gera o código ligado e executa o resultado em uma máquina didática baseada em acumulador.
 
 ## Fluxo implementado
 
@@ -38,7 +38,7 @@ Para uso manual:
 2. execute build/simulator com a imagem ligada;
 3. informe um número inteiro quando a instrução IN solicitar.
 
-## Competências demonstradas
+## Partes que desenvolvi
 
 - compiladores e programação de sistemas;
 - análise léxica simples e duas passagens;
